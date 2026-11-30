@@ -10,7 +10,7 @@ public class BaseDatos {
 
     private static final String URL = "jdbc:mysql://localhost:3306/cafeteria";
     private static final String USUARIO = "root";
-    private static final String CLAVE = "Kandly#19";
+    private static final String CLAVE = "INGRESA_TU_CLAVE";
 
     public static String probarConexion() {
         try {
