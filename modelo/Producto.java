@@ -9,8 +9,18 @@ public abstract class Producto {
         this.precio = precio;
     }
 
-    public String getNombre() { return nombre; }
-    public double getPrecio() { return precio; }
+    public String getNombre() {
+        return nombre;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
 
     public abstract String descripcion();
+
+    @Override
+    public String toString() {
+        return descripcion() + " - $" + precio;
+    }
 }

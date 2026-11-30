@@ -10,6 +10,6 @@ public class Comida extends Producto {
 
     @Override
     public String descripcion() {
-        return getNombre() + (caliente ? " servida caliente" : " servida fría");
+        return getNombre() + (caliente ? " servida(o) caliente" : " servida(o) fría(o)");
     }
 }
